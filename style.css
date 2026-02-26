@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 5vh;
+}
+
+.container{
+    border: 1px solid grey ;
+    width: 80%;
+    padding: 20px 50px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-direction: column;
+}
+
+#fruitSection ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    list-style: none;
+}
+#fruitSection li{
+    padding: 10px 20px;
+}
+#fruitSection li:hover{
+    cursor: pointer;
+    color: red;
+}
+
+#imageSection ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+#imageSection li{
+    padding: 10px;
+}
+#imageSection img{
+    width: 200px;
+}
