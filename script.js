@@ -29,7 +29,7 @@ function addFruit (fruit) {
 
 async function fetchFruit(fruit){
     try {
-        const resp = await fetch(`https://fruit-api-5v0j.onrender.com/fruits/${fruit}`)
+        const resp = await fetch(`https://fruit-salad-api-backend-intro.onrender.com/fruits/${fruit}`)
         if (resp.ok) {
             const data = await resp.json()
             addFruit(data)
@@ -58,7 +58,7 @@ async function fetchFruit(fruit){
 async function removeFruit(e) {
     try {
         e.target.remove()
-        const resp = await fetch(`https://fruit-api-5v0j.onrender.com/fruits/${e.target.textContent}`)
+        const resp = await fetch(`https://fruit-salad-api-backend-intro.onrender.com/fruits/${e.target.textContent}`)
 
         if (resp.ok){
             const data = await resp.json()
